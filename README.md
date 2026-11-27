@@ -7,7 +7,7 @@ A small demo project. It depends on two packages:
 
 ## Lockfile
 
-`package-lock.json` locks axios. The test package entry is added by `./regen-lock.sh`, after the test package 1.0.0 is published. Before that step, the lock has no test package entry, and no entry is faked.
+`package-lock.json` locks axios and the test package at exactly 1.0.0 (real `resolved` and `integrity` from the registry, written by `./regen-lock.sh`).
 
 ## Publish 1.0.0 and regen the lock
 
