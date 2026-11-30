@@ -5,6 +5,6 @@
   "description": "Demo project that depends on a harmless Pagelog test package and axios",
   "dependencies": {
     "axios": "^1.13.5",
-    "pagelog-test-package-harmless": "^1.0.0"
+    "pagelog-test-package-harmless": "1.0.0"
   }
 }
